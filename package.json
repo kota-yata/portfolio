@@ -1,0 +1,11 @@
+{
+  "name": "kota-yatagai-portfolio",
+  "private": true,
+  "scripts": {
+    "format": "prettier --write \"*.js\" \"i18n/*.js\"",
+    "format:check": "prettier --check \"*.js\" \"i18n/*.js\""
+  },
+  "devDependencies": {
+    "prettier": "3.10.1"
+  }
+}

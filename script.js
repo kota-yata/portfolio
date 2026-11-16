@@ -49,6 +49,14 @@ function updateSection(sectionId, sectionData, fieldLabels) {
         div.appendChild(title);
       }
 
+      if (entry.image) {
+        const image = document.createElement('img');
+        image.className = 'entry-image';
+        image.src = entry.image;
+        image.alt = entry.imageAlt ?? entry.title ?? '';
+        div.appendChild(image);
+      }
+
       if (entry.desc) {
         const desc = document.createElement('p');
         desc.textContent = entry.desc;

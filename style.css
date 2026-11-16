@@ -63,6 +63,13 @@ select {
   display: none;
 }
 
+.entry-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem 0;
+}
+
 
 a {
   color: var(--link-color);

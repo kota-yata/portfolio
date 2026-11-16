@@ -23,7 +23,9 @@ function initPrintDialog() {
   if (cancelBtn) cancelBtn.addEventListener('click', closePrintDialog);
   if (closeBtn) closeBtn.addEventListener('click', closePrintDialog);
   if (backdrop) backdrop.addEventListener('click', closePrintDialog);
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePrintDialog(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closePrintDialog();
+  });
 }
 
 function closePrintDialog() {
@@ -59,7 +61,9 @@ function renderOrderList() {
     const cb = document.createElement('input');
     cb.type = 'checkbox';
     cb.checked = item.include;
-    cb.addEventListener('change', () => { item.include = cb.checked; });
+    cb.addEventListener('change', () => {
+      item.include = cb.checked;
+    });
 
     const label = document.createElement('span');
     label.className = 'label';
@@ -71,12 +75,16 @@ function renderOrderList() {
     upBtn.type = 'button';
     upBtn.textContent = '↑';
     upBtn.disabled = idx === 0;
-    upBtn.addEventListener('click', () => { moveItem(idx, -1); });
+    upBtn.addEventListener('click', () => {
+      moveItem(idx, -1);
+    });
     const downBtn = document.createElement('button');
     downBtn.type = 'button';
     downBtn.textContent = '↓';
     downBtn.disabled = idx === printOrderState.length - 1;
-    downBtn.addEventListener('click', () => { moveItem(idx, +1); });
+    downBtn.addEventListener('click', () => {
+      moveItem(idx, +1);
+    });
 
     controls.appendChild(upBtn);
     controls.appendChild(downBtn);
@@ -118,7 +126,9 @@ function applyPrintOrderAndPrint() {
 
   closePrintDialog();
   window.print();
-  setTimeout(() => { staging.innerHTML = ''; }, 1000);
+  setTimeout(() => {
+    staging.innerHTML = '';
+  }, 1000);
 }
 
 document.addEventListener('DOMContentLoaded', () => {
