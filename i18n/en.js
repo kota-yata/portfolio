@@ -6,14 +6,14 @@ window.i18n_en = {
     protocols: 'Protocols',
   },
   featured: {
-    title: 'Featured Projects and OSS Contributions',
+    title: 'Featured Projects',
     entries: [
       {
         title: 'Live Point-cloud Volumetric Video Streaming over MoQ',
         image: 'assets/point-cloud-streaming.webp',
         imageAlt:
           'Illustration of a point-cloud baseball field with a predicted field of view, showing Moqtopus for transport and PCS for rendering.',
-        desc: "I am developing a low-latency point-cloud volumetric video streaming system for free-viewpoint sports viewing. To reduce bandwidth requirements, the system divides a scene into spatial segments and subscribes to MoQ tracks based on the viewer's predicted field of view. I use MoQ's Forward parameter to switch delivery without discarding queued frames, and Subscriber Priority to prioritize nearby segments. I also develop Moqtopus, a C++ MoQ client library built on MsQuic, and PCS, an Unreal Engine plugin that has demonstrated real-time playback of approximately 10 million points per frame at 30 FPS.",
+        desc: 'I have been developing a low-latency point-cloud volumetric video streaming system for free-viewpoint sports viewing. To reduce bandwidth requirements, the system divides a scene into spatial segments, map it to MoQ tracks and transmit only tracks within the predicted field of view. I also develop Moqtopus, a C++ MoQ client library built on MsQuic, and PCS, an Unreal Engine plugin that has demonstrated real-time playback of approximately 10 million points per frame at 30 FPS.',
         links: [
           {
             label: 'Moqtopus',
@@ -30,7 +30,7 @@ window.i18n_en = {
         ],
       },
       {
-        title: 'Receiver Audio Subscription for Jitsi Meet',
+        title: "Receiver Audio Subscription for Jitsi Meet (GSoC 25')",
         image: 'assets/audio-subscription.webp',
         imageAlt:
           'Diagram of three clients subscribing to selected audio streams through Jitsi Videobridge.',
